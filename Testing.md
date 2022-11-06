@@ -14,19 +14,15 @@ However in the image below, "not a number" was added as an input to test if it w
 
 Adding songs was option 1 (Selection 1 ) , IT asks the user to enter the song title, artist and play count. After the user is finished inputting the data, a message appears, indicating that the song has been added. In this instance, its “Song Added!”  
 
-##Viewing playlist
+##Viewing playlist  
 ![image](https://user-images.githubusercontent.com/114736407/200201157-8fed0abe-9d7b-41c2-b54e-e2b0851ab702.png)  
 ![image](https://user-images.githubusercontent.com/114736407/200201161-331ade5f-b98b-430e-ba88-4977e519b7fa.png)  
 Testing the view playlist option went smoothly, the terminal printed all the songs that were added to the playlist  
 
-##Removing songs from playlist
+##Removing songs from playlist  
 ![image](https://user-images.githubusercontent.com/114736407/200201251-9c91ecc3-8cfe-4e9b-8493-b5261a23dc1c.png)  
 Removing songs went smoothly too, I picked a number at random and removed number 7. To ensure that it was removed, I printed the playlist again to see if it was on the list or not (shown below).  
 ![image](https://user-images.githubusercontent.com/114736407/200201332-69341331-1c56-4190-9542-5f817517bc7f.png)  
 The image above shows that number 7 isn't allocated to "All Mighty Push", as it was before removing it from the playlist.  
 
 ##Viewing playlist by playcount
-
-
-
-
