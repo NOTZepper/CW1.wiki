@@ -6,8 +6,8 @@
 
 The initial selection ranged from 1-4. In the example above, 1 was the selected task, and the Song title was requested.  
 However in the image below, "not a number" was added as an input to test if it would work if a different input was provided.  
-![image](https://user-images.githubusercontent.com/114736407/200191892-944436ce-d2f6-43ac-bd73-1fe0bed75ee8.png)
-##Adding songs to playlist
+![image](https://user-images.githubusercontent.com/114736407/200191892-944436ce-d2f6-43ac-bd73-1fe0bed75ee8.png)  
+## **Adding songs to playlist**
  
 ![image](https://user-images.githubusercontent.com/114736407/200191899-3c671eb8-c777-4bd3-86c9-bed20901c856.png)  
 
