@@ -1,1 +1,0 @@
-This program allows you to input songs and store them in a playlist. You can also remove songs from the playlist along with viewing ("printing") the playlist as a whole and by a specific number of play counts.
